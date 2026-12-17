@@ -4,13 +4,11 @@
 
 ## Live Demo
 
-Experience the LSTM-based Next Word Prediction
-model through an interactive web application.
+[![Launch Application](https://img.shields.io/badge/Launch%20Application-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://predictyournextword.streamlit.app/)
 
-🔗 [Try the Live Application](https://predictyournextword.streamlit.app/)
+**Live Application:** https://predictyournextword.streamlit.app/
 
-Enter a sentence and let the trained LSTM model
-predict the most probable next word in real time.
+Experience the interactive Next Word Prediction application powered by Deep Learning, LSTM, Natural Language Processing (NLP), and Streamlit.
 
 An end-to-end Natural Language Processing (NLP) project that uses a Long Short-Term Memory (LSTM) neural network to predict the next word in a sequence of text. The model learns language patterns from a collection of quotes and is integrated into an interactive Streamlit application for real-time inference.
 
