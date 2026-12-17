@@ -2,6 +2,16 @@
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?logo=tensorflow) ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit) ![NLP](https://img.shields.io/badge/NLP-Next%20Word%20Prediction-purple)
 
+## Live Demo
+
+Experience the LSTM-based Next Word Prediction
+model through an interactive web application.
+
+🔗 [Try the Live Application](https://predictyournextword.streamlit.app/)
+
+Enter a sentence and let the trained LSTM model
+predict the most probable next word in real time.
+
 An end-to-end Natural Language Processing (NLP) project that uses a Long Short-Term Memory (LSTM) neural network to predict the next word in a sequence of text. The model learns language patterns from a collection of quotes and is integrated into an interactive Streamlit application for real-time inference.
 
 ## Features
