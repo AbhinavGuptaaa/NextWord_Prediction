@@ -166,7 +166,6 @@ The example is illustrative; the actual predicted word depends on the trained mo
 ## Author
 
 **Abhinav Gupta**  
-B.Tech Computer Science and Engineering | SRM Institute of Science and Technology
 
 GitHub: [AbhinavGuptaaa](https://github.com/AbhinavGuptaaa)
 
